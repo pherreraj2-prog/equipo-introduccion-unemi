@@ -1,10 +1,15 @@
+Tema:
+Control de versiones con Git y GitHub
+
 Integrantes del equipo:
-- Patrick Jordano Herrera Jiménez (A cargo de las diapositivas 7,8 y 9)
-- Christian Fernando Vega Olivares (A cargo de las diapositivas 4,5 y 6)
-- Alexis David Pucha Tene (A cargo de la Introducción y las diapositivas 2 y 3)
+- Pucha Tene Alexis David 
+  Tema a cargo: Introducción al contro de versiones 
+- Vega Olivares Christian Fernando 
+  Tema a cargo: Comandos básicos de Git
+- Herrera Jiménez Patrick Jordano 
+  Tema a cargo: Creación del repositorio público
 
 Materia:
 Introducción a la ingeniería de software
-
-Tema:
-Control de versiones con Git y GitHub
+Docente:
+MSc.Denis Mendoza
